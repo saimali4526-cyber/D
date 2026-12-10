@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Subtle outer neon glow ring -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/neon_green_glow" />
+        </shape>
+    </item>
+    <!-- Inner dark circle with crisp neon green stroke -->
+    <item
+        android:bottom="6dp"
+        android:left="6dp"
+        android:right="6dp"
+        android:top="6dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/surface_logo" />
+            <stroke
+                android:width="2.5dp"
+                android:color="@color/neon_green" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,6 @@
+{
+  "name": "About Dev - Dark Mods",
+  "description": "Clean dark-themed developer profile app for Dark Mods with quick links to Telegram and app sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

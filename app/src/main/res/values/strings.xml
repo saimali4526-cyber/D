@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">About Dev - Dark Mods</string>
+    <string name="logo_initials">DM</string>
+    <string name="logo_content_description">Dark Mods profile emblem</string>
+    <string name="developer_name">Dark Mods</string>
+    <string name="developer_tagline">Android Developer | Mod Apps</string>
+
+    <string name="label_developer">Developer</string>
+    <string name="value_developer">Dark Mods</string>
+    <string name="label_channel">Channel</string>
+    <string name="value_channel">DARK MODS</string>
+    <string name="label_status">Status</string>
+    <string name="value_status">Active ✅</string>
+
+    <string name="btn_join_telegram">Join Telegram Channel</string>
+    <string name="btn_contact_developer">Contact Developer</string>
+    <string name="btn_share_app">Share App</string>
+
+    <string name="footer_made_by">Made by Dark Mods</string>
+
+    <string name="url_telegram_channel">https://t.me/DARK_MODS</string>
+    <string name="url_contact_developer">https://t.me/PK_DEVLOPER</string>
+    <string name="share_subject">About Dev - Dark Mods</string>
+    <string name="share_text">Check out Dark Mods on Telegram: https://t.me/DARK_MODS</string>
+    <string name="share_chooser_title">Share Dark Mods</string>
+    <string name="error_no_browser">No app found to open this link.</string>
+</resources>
